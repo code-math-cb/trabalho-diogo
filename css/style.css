@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0d0d0d;
+  color: #e0e0e0;
+  line-height: 1.5;
+}
+
+/* Cabeçalho */
+header {
+  background: linear-gradient(90deg, #440000, #220000);
+  color: #fff;
+  padding: 1.2rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 4px #000;
+}
+
+header nav {
+  margin-top: 0.8rem;
+}
+
+header input {
+  padding: 0.6rem 1rem;
+  width: 70%;
+  max-width: 400px;
+  border-radius: 25px;
+  border: 1px solid #660000;
+  background: #1a1a1a;
+  color: #eee;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+header input:focus {
+  outline: none;
+  border-color: #cc0000;
+  box-shadow: 0 0 10px #cc0000;
+}
+
+/* Conteúdo principal */
+main {
+  padding: 2rem 1rem;
+}
+
+/* Seções */
+section {
+  margin-bottom: 2.5rem;
+  background: #1c1c1c;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+/* Títulos */
+h2 {
+  margin-bottom: 1rem;
+  color: #ff4d4d;
+  border-bottom: 1px solid #660000;
+  padding-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #ff6666;
+}
+
+form input {
+  padding: 0.6rem 1rem;
+  margin-top: 0.3rem;
+  border-radius: 8px;
+  border: 1px solid #660000;
+  background: #111;
+  color: #eee;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #ff0000;
+  box-shadow: 0 0 10px #ff0000;
+}
+
+/* Botões */
+form button {
+  margin-top: 0.9
+  4%5;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #cc0000, #660000);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+form button:hover {
+  background: linear-gradient(45deg, #ff0000, #990000);
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.7);
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #1c1c1c;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+th, td {
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 1px solid #660000;
+}
+
+th {
+  background: linear-gradient(90deg, #440000, #220000);
+  color: #fff;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background: #222;
+}
+
+tr:hover {
+  background: #330000;
+  transition: background 0.3s ease;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.modal-content {
+  background: #1c1c1c;
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.7);
+  color: #ff6666;
+}
+
+.modal button {
+  margin: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#confirm-delete {
+  background: #cc0000;
+  color: #fff;
+}
+
+#confirm-delete:hover {
+  background: #ff0000;
+  transform: scale(1.05);
+}
+
+#cancel-delete {
+  background: #555;
+  color: #fff;
+}
+
+#cancel-delete:hover {
+  background: #777;
+  transform: scale(1.05);
+}
+
+/* Flash vermelho */
+.flash-evil {
+  animation: flash 0.4s ease-in-out;
+}
+
+@keyframes flash {
+  0% { background-color: #0d0d0d; }
+  50% { background-color: #660000; }
+  100% { background-color: #0d0d0d; }
+}

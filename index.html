@@ -1,81 +1,75 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cadastro de Usuários</title>
-  
-  <!-- Importando CSS -->
+  <title>Cadastro da Liga Sombria</title>
+  <!-- CSS -->
+   <link rel="shortcut icon" href="img/favicon3.png" type="image/x-icon">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
   <!-- Cabeçalho -->
   <header>
-    <h1>Sistema de Cadastro de Usuários</h1>
+    <h1>🕷️ Liga Sombria — Cadastro de Vilões</h1>
     <nav>
-      <input type="text" id="search" placeholder="🔍 Buscar por nome ou email">
+      <input type="text" id="search" placeholder="Procurar vilão por nome ou codinome...">
     </nav>
   </header>
 
-  <!-- Conteúdo principal -->
+  <!-- Conteúdo Principal -->
   <main>
     <!-- Formulário de Cadastro -->
     <section id="form-section">
-      <h2>Cadastro de Usuário</h2>
+      <h2>Recrutamento Sombrio</h2>
       <form id="user-form">
-        <!-- Nome -->
-        <label for="name">Nome:</label>
-        <input type="text" id="name" name="name" required>
+        <label for="name">Nome Verdadeiro:</label>
+        <input type="text" id="name" name="name" placeholder="Seu nome" required>
 
-        <!-- Email -->
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required>
+        <label for="email">Codinome (Email de Contato):</label>
+        <input type="email" id="email" name="email" placeholder="Seu email" required>
 
-        <!-- Telefone -->
-        <label for="phone">Telefone:</label>
-        <input type="tel" id="phone" name="phone" pattern="[0-9]{10,11}" required placeholder="Apenas números (10 ou 11 dígitos)">
+        <label for="phone">Canal de Comunicação:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10,11}" required placeholder="Número criptografado (10 ou 11 dígitos)">
 
+        <label for="age">Idade Sombria:</label>
+        <input type="number" id="age" name="age" placeholder="Sua idade" min="0" required>
 
-        <!-- Idade -->
-        <label for="age">Idade:</label>
-        <input type="number" id="age" name="age" min="0" required>
+        <label for="address">Esconderijo:</label>
+        <input type="text" id="address" name="address" placeholder="Seu endereço" required>
 
-        <!-- Endereço -->
-        <label for="address">Endereço:</label>
-        <input type="text" id="address" name="address" required>
-
-        <!-- Botões -->
-        <button type="submit">Salvar</button>
+        <button type="submit">Registrar Vilão</button>
         <button type="reset">Limpar</button>
       </form>
     </section>
 
     <!-- Tabela de Listagem -->
     <section id="list-section">
-      <h2>Usuários Cadastrados</h2>
+      <h2>Vilões Recrutados</h2>
       <table>
         <thead>
           <tr>
             <th>Nome</th>
-            <th>Email</th>
-            <th>Telefone</th>
+            <th>Codinome</th>
+            <th>Canal</th>
             <th>Idade</th>
-            <th>Endereço</th>
+            <th>Esconderijo</th>
             <th>Ações</th>
           </tr>
         </thead>
         <tbody id="user-list">
-          <!-- Usuários serão inseridos aqui dinamicamente via JS -->
+          <!-- Usuários inseridos via JS -->
         </tbody>
       </table>
     </section>
   </main>
 
-  <!-- Modal de confirmação de exclusão -->
+  <!-- Modal de confirmação -->
   <div id="modal" class="modal">
     <div class="modal-content">
-      <p>Tem certeza que deseja excluir este usuário?</p>
+      <p>Tem certeza que deseja banir este vilão?</p>
       <button id="confirm-delete">Sim</button>
       <button id="cancel-delete">Cancelar</button>
     </div>
@@ -83,10 +77,10 @@
 
   <!-- Rodapé -->
   <footer>
-    <p>&copy; 2025 - Sistema de Cadastro</p>
+    <p>&copy; 2025 - Liga Sombria</p>
   </footer>
 
-  <!-- Importando Scripts -->
+  <!-- JS -->
   <script src="js/validation.js"></script>
   <script src="js/crud.js"></script>
   <script src="js/main.js"></script>
